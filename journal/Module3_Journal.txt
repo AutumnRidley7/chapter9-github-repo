@@ -1,0 +1,8 @@
+Chapter 9 Journal - Quick Start with GitHub:
+
+1. Created a new repository on GitHub.
+2. Learned how remote repositories work, including pushing and pulling.
+3. Linked my local repository to the GitHub repository using 'git remote add origin'.
+4. Practiced committing changes locally and pushing them to the remote repository.
+5. Observed the differences between local and remote repositories.
+6. Learned best practices for commit messages and organizing repository files.
